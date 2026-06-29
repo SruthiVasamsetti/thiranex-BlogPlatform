@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thiranex Blog</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container">
+        <div class="brand">Thiranex Blog</div>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="auth.html">Login</a>
+          <a href="dashboard.html" id="dashboard-link" class="hidden">Dashboard</a>
+          <button id="logout-btn" class="hidden">Logout</button>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container hero">
+      <section class="hero-grid">
+        <div class="card">
+          <h1>Stories, ideas, and conversations in one place.</h1>
+          <p>Explore engaging posts, leave thoughtful comments, and publish your own perspective with a polished full-stack blogging experience.</p>
+        </div>
+        <div class="card">
+          <div class="auth-card">
+            <h2>Join the conversation</h2>
+            <p id="auth-message" class="empty-state">Create an account or sign in to start publishing and commenting.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid">
+        <div class="post-list card" id="post-list"></div>
+        <div class="detail-card card">
+          <div id="post-detail" class="hidden">
+            <h2 id="post-title"></h2>
+            <div id="post-meta" class="meta"></div>
+            <p id="post-body"></p>
+            <h3>Comments</h3>
+            <form id="comment-form" class="form-group">
+              <input id="comment-name" name="commentName" placeholder="Your name" required />
+              <textarea id="comment-text" name="commentText" placeholder="Write a comment..." required></textarea>
+              <button class="btn-primary" type="submit">Submit Comment</button>
+            </form>
+            <div id="comments-list" class="comment-list"></div>
+          </div>
+          <div id="detail-content" class="empty-state">Select a blog post to read it and leave a comment.</div>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

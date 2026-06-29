@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard • Thiranex Blog</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container">
+        <div class="brand">Thiranex Blog</div>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="auth.html">Login</a>
+          <a href="dashboard.html" id="dashboard-link" class="hidden">Dashboard</a>
+          <button id="logout-btn" class="hidden">Logout</button>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container" style="padding: 2.2rem 0 3rem;">
+      <div class="grid">
+        <section class="card dashboard-card">
+          <div class="dashboard-actions">
+            <h2 id="dashboard-title-heading">Create a New Post</h2>
+            <button id="post-create-btn" class="btn-primary">New Post</button>
+          </div>
+          <div id="dashboard-message" class="empty-state"></div>
+          <form id="dashboard-form" class="form-group">
+            <div class="form-group">
+              <label for="dashboard-title">Title</label>
+              <input id="dashboard-title" name="title" placeholder="Enter a compelling title" required />
+            </div>
+            <div class="form-group">
+              <label for="dashboard-content">Content</label>
+              <textarea id="dashboard-content" name="content" placeholder="Write your story here..." required></textarea>
+            </div>
+            <button class="btn-primary" type="submit">Save Post</button>
+          </form>
+        </section>
+
+        <aside class="card sidebar-card">
+          <div id="user-badge" class="empty-state hidden"></div>
+          <h3>Your Posts</h3>
+          <div id="dashboard-list" class="post-list"></div>
+        </aside>
+      </div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
